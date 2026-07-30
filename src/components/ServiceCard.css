@@ -1,0 +1,65 @@
+/* ===== Service Card (Brutalist) ===== */
+.service-card {
+  padding: 40px;
+  position: relative;
+  cursor: default;
+  display: flex;
+  flex-direction: column;
+}
+
+.service-card[role='button'] {
+  cursor: pointer;
+}
+
+.service-card__icon-wrap {
+  margin-bottom: 24px;
+  color: var(--color-black);
+}
+
+.flat-card--dark .service-card__icon-wrap {
+  color: var(--color-accent);
+}
+
+.service-card__title {
+  margin-bottom: 12px;
+}
+
+.flat-card--dark .service-card__title {
+  color: var(--color-white);
+}
+
+.service-card__desc {
+  flex: 1;
+}
+
+.flat-card--dark .service-card__desc {
+  color: var(--text-light-secondary);
+}
+
+.service-card__arrow {
+  margin-top: 32px;
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-none);
+  background: var(--color-black);
+  color: var(--color-white);
+  transition: all var(--transition-fast);
+}
+
+.service-card:hover .service-card__arrow {
+  background: var(--color-accent);
+  color: var(--color-black);
+}
+
+.flat-card--dark .service-card__arrow {
+  background: var(--color-white);
+  color: var(--color-black);
+}
+
+.flat-card--dark:hover .service-card__arrow {
+  background: var(--color-accent);
+  color: var(--color-black);
+}

@@ -1,0 +1,192 @@
+/* ===== About Page (Brutalist) ===== */
+.about-section-header {
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto 64px;
+}
+
+/* Story */
+.about-story {
+  padding: var(--section-padding);
+}
+
+.about-story__content {
+  max-width: 900px;
+}
+
+.about-story h2 {
+  margin-bottom: 40px;
+}
+
+.about-story__text {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  font-size: 1.25rem;
+  color: var(--text-dark-secondary);
+}
+
+/* Mission / Vision */
+.about-mv {
+  padding: 120px 0;
+  border-top: 2px solid var(--color-border);
+  border-bottom: 2px solid var(--color-border);
+}
+
+.about-mv__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+}
+
+.about-mv__card {
+  padding: 64px 48px;
+  height: 100%;
+}
+
+.about-mv__icon {
+  color: var(--color-accent);
+  margin-bottom: 32px;
+}
+
+.about-mv__card h3 {
+  margin-bottom: 24px;
+}
+
+.about-mv__card p {
+  color: var(--text-light-secondary);
+  font-size: 1.125rem;
+  line-height: 1.6;
+}
+
+/* Values */
+.about-values {
+  padding: var(--section-padding);
+}
+
+.about-values__grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 32px;
+}
+
+.about-values__card {
+  padding: 48px;
+}
+
+.about-values__card-icon {
+  color: var(--color-black);
+  margin-bottom: 24px;
+}
+
+.about-values__card h4 {
+  margin-bottom: 16px;
+}
+
+.about-values__card p {
+  color: var(--text-dark-secondary);
+}
+
+/* Locations */
+.about-locations {
+  padding: var(--section-padding);
+  border-top: 2px solid var(--color-border-light);
+}
+
+.about-locations__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.about-locations__card {
+  padding: 40px;
+  text-align: center;
+}
+
+.about-locations__pin {
+  color: var(--color-accent);
+  margin: 0 auto 16px;
+}
+
+.about-locations__card h4 {
+  margin-bottom: 8px;
+}
+
+.about-locations__type {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text-dark-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* Team CTA */
+.about-team-cta {
+  padding: 120px 0;
+  text-align: center;
+  border-top: 2px solid var(--color-border);
+}
+
+.about-team-cta__inner {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.about-team-cta__icon {
+  color: var(--color-accent);
+  margin-bottom: 24px;
+}
+
+.about-team-cta__inner h2 {
+  margin-bottom: 24px;
+}
+
+.about-team-cta__inner p {
+  font-size: 1.25rem;
+  color: var(--text-light-secondary);
+  margin-bottom: 48px;
+}
+
+.about-team-cta__actions {
+  display: flex;
+  justify-content: center;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .about-mv__grid,
+  .about-values__grid {
+    grid-template-columns: 1fr;
+  }
+  .about-mv {
+    padding: 80px 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .about-locations__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .about-locations__grid {
+    grid-template-columns: 1fr;
+  }
+  .about-story__text {
+    font-size: 1.1rem;
+  }
+  .about-mv__card {
+    padding: 40px 24px;
+  }
+  .about-values__card {
+    padding: 32px 24px;
+  }
+  .about-team-cta {
+    padding: 80px 0;
+  }
+  .about-team-cta__inner h2 {
+    font-size: clamp(2rem, 6vw, 3rem);
+  }
+}
