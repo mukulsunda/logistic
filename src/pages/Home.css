@@ -156,4 +156,67 @@
   .home-stats__grid {
     grid-template-columns: 1fr;
   }
+
+  .home-section-header {
+    text-align: left;
+    margin-bottom: 32px;
+    padding: 0;
+  }
+
+  .home-section-header h2 br {
+    display: none;
+  }
+
+  .home-section-subtitle {
+    font-size: 1rem;
+    margin-top: 20px;
+  }
+
+  .home-how__step {
+    padding: 28px 22px;
+  }
+
+  .home-how__step-number {
+    font-size: 3rem;
+    margin-bottom: 16px;
+  }
+
+  .home-cta {
+    padding: 92px 0;
+  }
+
+  .home-cta__subtitle {
+    font-size: 1rem;
+    margin-bottom: 28px;
+  }
+}
+
+@media (max-width: 480px) {
+  .home-why,
+  .home-services,
+  .home-how,
+  .home-testimonials {
+    padding: 68px 0;
+  }
+
+  .home-stats {
+    padding: 72px 0;
+  }
+
+  .home-services__cta,
+  .home-cta__actions {
+    justify-content: stretch;
+  }
+
+  .home-services__cta .btn,
+  .home-cta__actions .btn {
+    width: 100%;
+  }
+
+  .home-how__steps,
+  .home-why__grid,
+  .home-services__grid,
+  .home-stats__grid {
+    gap: 18px;
+  }
 }

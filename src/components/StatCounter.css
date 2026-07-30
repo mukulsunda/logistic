@@ -47,3 +47,32 @@
 .stat-counter--light .stat-counter__value {
   color: var(--color-black);
 }
+
+@media (max-width: 768px) {
+  .stat-counter {
+    padding: 24px 0;
+    gap: 18px;
+  }
+
+  .stat-counter__header {
+    gap: 12px;
+  }
+
+  .stat-counter__label {
+    font-size: 0.92rem;
+  }
+
+  .stat-counter__value {
+    font-size: clamp(2.5rem, 11vw, 3.3rem);
+  }
+}
+
+@media (max-width: 480px) {
+  .stat-counter {
+    padding: 20px 0;
+  }
+
+  .stat-counter__label {
+    font-size: 0.85rem;
+  }
+}

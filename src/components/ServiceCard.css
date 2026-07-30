@@ -63,3 +63,32 @@
   background: var(--color-accent);
   color: var(--color-black);
 }
+
+@media (max-width: 768px) {
+  .service-card {
+    padding: 28px 22px;
+  }
+
+  .service-card__icon-wrap {
+    margin-bottom: 18px;
+  }
+
+  .service-card__title {
+    margin-bottom: 10px;
+  }
+
+  .service-card__desc {
+    font-size: 0.98rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .service-card {
+    padding: 22px 18px;
+  }
+
+  .service-card__icon-wrap svg {
+    width: 28px;
+    height: 28px;
+  }
+}
