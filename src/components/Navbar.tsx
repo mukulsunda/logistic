@@ -78,11 +78,11 @@ export default function Navbar() {
             </Link>
           </div>
         </div>
-
-        {isMobileOpen && (
-          <div className="navbar__overlay" onClick={() => setIsMobileOpen(false)} />
-        )}
       </nav>
+
+      {isMobileOpen && (
+        <div className="navbar__overlay" onClick={() => setIsMobileOpen(false)} />
+      )}
 
       {/* Bottom Navigation for Mobile */}
       <div className="navbar__bottom">

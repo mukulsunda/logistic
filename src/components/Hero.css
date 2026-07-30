@@ -115,7 +115,7 @@
   }
 
   .hero__title {
-    font-size: clamp(2.8rem, 13vw, 4.8rem);
+    font-size: clamp(2.2rem, 10vw, 4rem);
   }
 
   .hero__bottom-row {
@@ -135,13 +135,13 @@
 
 @media (max-width: 480px) {
   .hero {
-    min-height: calc(100svh - 74px);
+    min-height: auto;
     align-items: flex-start;
   }
 
   .hero__container {
-    padding-top: 80px !important;
-    padding-bottom: 80px !important;
+    padding-top: 50px !important;
+    padding-bottom: 50px !important;
   }
 
   .hero__content {
@@ -149,7 +149,7 @@
   }
 
   .hero__title {
-    font-size: clamp(2.45rem, 15vw, 3.8rem);
+    font-size: clamp(1.8rem, 9vw, 2.5rem);
   }
 
   .hero__bottom-row {
