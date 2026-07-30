@@ -102,7 +102,7 @@ export default function Home() {
           <SectionReveal>
             <div className="home-section-header">
               <span className="section-label">Why Choose Us</span>
-              <h2>We're Different Because<br />We Actually <span className="text-accent">Care</span></h2>
+              <h2>We're Different Because <br /> We Actually <span className="text-accent">Care</span></h2>
               <p className="home-section-subtitle">
                 We combine cutting-edge logistics technology with a personal touch that big carriers simply can't match. Internal efficiency, backed by a personal touch for you.
               </p>

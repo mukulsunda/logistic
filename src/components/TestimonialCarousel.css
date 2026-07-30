@@ -23,6 +23,7 @@
   animation: brutalSlideIn 0.5s cubic-bezier(0.2, 0.8, 0.2, 1);
 }
 
+.section-dark .testimonial-carousel__quote,
 .section-dark-alt .testimonial-carousel__quote {
   color: var(--text-light);
 }
@@ -56,6 +57,7 @@
   letter-spacing: 0.05em;
 }
 
+.section-dark .testimonial-carousel__name,
 .section-dark-alt .testimonial-carousel__name {
   color: var(--text-light);
 }
@@ -65,6 +67,7 @@
   color: var(--text-dark-secondary);
 }
 
+.section-dark .testimonial-carousel__role,
 .section-dark-alt .testimonial-carousel__role {
   color: var(--text-light-secondary);
 }
@@ -83,6 +86,7 @@
   transition: all var(--transition-fast);
 }
 
+.section-dark .testimonial-carousel__btn,
 .section-dark-alt .testimonial-carousel__btn {
   color: var(--text-light);
 }
@@ -105,6 +109,7 @@
   transition: all var(--transition-fast);
 }
 
+.section-dark .testimonial-carousel__dot,
 .section-dark-alt .testimonial-carousel__dot {
   background: var(--color-border);
 }
@@ -114,6 +119,7 @@
   transform: scale(1.5);
 }
 
+.section-dark .testimonial-carousel__dot--active,
 .section-dark-alt .testimonial-carousel__dot--active {
   background: var(--color-accent);
 }
