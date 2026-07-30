@@ -208,3 +208,54 @@
     height: 44px;
   }
 }
+
+/* Bottom Navigation (Mobile Only) */
+.navbar__bottom {
+  display: none;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: var(--color-white);
+  border-top: 2px solid var(--color-border-light);
+  z-index: 1000;
+  padding-bottom: env(safe-area-inset-bottom);
+  box-shadow: 0 -4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.navbar__bottom-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+  padding: 12px 0;
+  color: var(--text-dark-secondary);
+  font-size: 0.75rem;
+  font-weight: 600;
+  gap: 4px;
+  transition: all var(--transition-fast);
+}
+
+.navbar__bottom-item:hover,
+.navbar__bottom-item.active {
+  color: var(--color-black);
+}
+
+.navbar__bottom-item.active svg {
+  color: var(--color-accent-hover);
+}
+
+@media (max-width: 768px) {
+  .navbar__bottom {
+    display: flex;
+  }
+  
+  /* Hide standard mobile toggle since we have bottom nav, unless you want it for other links */
+  /* .navbar__toggle { display: none; } */
+  
+  /* Add padding to body to prevent content from hiding behind bottom nav */
+  body {
+    padding-bottom: calc(70px + env(safe-area-inset-bottom));
+  }
+}
